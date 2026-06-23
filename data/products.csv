@@ -1,0 +1,16 @@
+product_id,name,description,category,vendor,price,original_price,sizes_available,tags,in_stock,on_sale,is_clearance,bestseller_score
+1001,Elegant Modest Evening Gown,"Floor-length modest evening gown with lace overlay and long sleeves",Dresses,Bella Couture,249.99,349.99,"2;4;6;8;10;12",modest;evening;formal;lace,True,True,False,8.7
+1002,Classic A-Line Cocktail Dress,"Knee-length A-line cocktail dress with sweetheart neckline",Dresses,Luxe Label,189.00,189.00,"4;6;8;10",cocktail;party;classic,True,False,False,7.2
+1003,Bohemian Maxi Dress,"Flowy bohemian maxi dress with floral print and v-neck",Dresses,Free Spirit Co,129.99,159.99,"S;M;L;XL",bohemian;casual;floral;maxi,True,True,False,6.5
+1004,Silk Wrap Blouse,"Luxurious silk wrap blouse with tie detail",Tops,Bella Couture,89.99,89.99,"XS;S;M;L;XL",silk;wrap;elegant;work,True,False,False,5.8
+1005,Sequin Mini Dress,"Dazzling sequin mini dress for special occasions",Dresses,Glamour House,299.00,450.00,"2;4;6;8",sequin;party;glamour;evening,True,True,False,9.1
+1006,Modest Formal Jumpsuit,"Wide-leg formal jumpsuit with high neckline and belt",Jumpsuits,Modest Mode,199.99,199.99,"4;6;8;10;12;14",modest;formal;jumpsuit;work,True,False,False,7.8
+1007,Cashmere Cardigan,"Ultra-soft cashmere cardigan in neutral tones",Outerwear,Luxe Label,179.00,179.00,"S;M;L",cashmere;cozy;layering;luxury,True,False,False,6.9
+1008,Clearance Floral Sundress,"Light floral sundress — final sale clearance",Dresses,Free Spirit Co,39.99,99.99,"6;10",floral;casual;summer;sundress,True,False,True,4.2
+1009,Tailored Blazer,"Structured tailored blazer for professional settings",Outerwear,Corporate Chic,159.00,159.00,"2;4;6;8;10",blazer;work;professional;tailored,True,False,False,7.5
+1010,Modest Embroidered Maxi,"Hand-embroidered modest maxi dress with full sleeves",Dresses,Modest Mode,279.99,279.99,"6;8;10;12",modest;embroidered;maxi;evening,True,False,False,8.3
+1011,Off-Shoulder Satin Gown,"Stunning off-shoulder satin gown for black-tie events",Dresses,Glamour House,399.00,399.00,"4;6;8",satin;gown;black-tie;evening,True,False,False,9.4
+1012,Linen Wide-Leg Pants,"Breathable linen wide-leg pants for summer",Bottoms,Free Spirit Co,69.99,69.99,"S;M;L;XL",linen;casual;summer;wide-leg,True,False,False,5.1
+1013,Velvet Evening Dress,"Rich velvet evening dress with modest cut",Dresses,Bella Couture,219.00,319.00,"4;6;8;10;12",velvet;evening;modest;formal,True,True,False,8.0
+1014,Clearance Sequin Top,"Sparkly sequin top — final sale",Tops,Glamour House,29.99,89.99,"M;L",sequin;party;clearance;top,False,False,True,3.5
+1015,Pleated Midi Skirt,"Elegant pleated midi skirt in jewel tones",Bottoms,Luxe Label,99.00,99.00,"XS;S;M;L;XL",pleated;midi;elegant;work,True,False,False,6.3

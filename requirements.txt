@@ -1,0 +1,12 @@
+# Core
+langchain>=0.3.0
+langchain-core>=0.3.0
+pydantic>=2.0
+
+# LLM Providers (install the one you plan to use)
+langchain-openai>=0.3.0        # For OpenAI (GPT-4o, GPT-4, etc.)
+langchain-groq>=0.3.0          # For Groq (Llama 3.3, Mixtral, etc.)
+# langchain-nvidia-ai-endpoints>=0.3.0  # For NVIDIA NIM (uncomment if needed)
+
+# Utilities
+python-dotenv>=1.0.0

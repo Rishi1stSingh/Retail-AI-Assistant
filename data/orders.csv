@@ -1,0 +1,11 @@
+order_id,customer_name,customer_email,order_date,status,product_id,product_name,quantity,unit_price,size,was_on_sale,was_clearance,total_amount,shipping_address
+1041,Sarah Johnson,sarah.j@email.com,2026-06-10,delivered,1001,Elegant Modest Evening Gown,1,249.99,8,True,False,249.99,123 Oak Street Apt 4B New York NY 10001
+1042,Emily Chen,emily.chen@email.com,2026-05-15,delivered,1005,Sequin Mini Dress,1,299.00,6,True,False,299.00,456 Maple Ave Suite 201 Los Angeles CA 90001
+1043,Maria Garcia,maria.g@email.com,2026-06-18,delivered,1002,Classic A-Line Cocktail Dress,1,189.00,8,False,False,189.00,789 Pine Road Chicago IL 60601
+1044,Jessica Williams,jess.w@email.com,2026-04-01,delivered,1008,Clearance Floral Sundress,1,39.99,6,False,True,39.99,321 Elm Boulevard Houston TX 77001
+1045,Amanda Roberts,amanda.r@email.com,2026-06-20,shipped,1011,Off-Shoulder Satin Gown,1,399.00,6,False,False,399.00,654 Cedar Lane Miami FL 33101
+1046,Rachel Kim,rachel.k@email.com,2026-06-05,delivered,1013,Velvet Evening Dress,1,219.00,10,True,False,219.00,987 Birch Court Seattle WA 98101
+1047,Lauren Davis,lauren.d@email.com,2026-03-10,delivered,1009,Tailored Blazer,1,159.00,6,False,False,159.00,147 Walnut Drive Boston MA 02101
+1048,Sophia Martinez,sophia.m@email.com,2026-06-19,pending,1006,Modest Formal Jumpsuit,1,199.99,8,False,False,199.99,258 Spruce Way Denver CO 80201
+1049,Olivia Thompson,olivia.t@email.com,2026-06-01,delivered,1014,Clearance Sequin Top,1,29.99,M,False,True,29.99,369 Ash Street San Francisco CA 94101
+1050,Hannah Wilson,hannah.w@email.com,2026-06-15,delivered,1003,Bohemian Maxi Dress,2,129.99,M,True,False,259.98,741 Redwood Place Portland OR 97201
