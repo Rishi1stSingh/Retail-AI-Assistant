@@ -16,9 +16,9 @@ from agents.retail_agent import build_agent
 
 
 
-# ---------------------------------------------------------------------------
+
 # LLM factory
-# ---------------------------------------------------------------------------
+
 
 def _create_llm(provider: str):
     """Create a LangChain chat model based on the chosen provider.
@@ -56,19 +56,18 @@ def _create_llm(provider: str):
         sys.exit(1)
 
 
-# ---------------------------------------------------------------------------
+
 # CLI loop
-# ---------------------------------------------------------------------------
+
 
 BANNER = r"""
-╔══════════════════════════════════════════════════════════════╗
-║              🛍️  RETAIL AI ASSISTANT  🛍️                    ║
-║                                                              ║
-║   Personal Shopper  •  Customer Support  •  Return Policy    ║
-║                                                              ║
-║   Type your question and press Enter.                        ║
-║   Type 'quit' or 'exit' to leave.                            ║
-╚══════════════════════════════════════════════════════════════╝
+
+               RETAIL AI ASSISTANT          
+
+  Personal Shopper  •  Customer Support  •  Return Policy                                                                  
+  Type your question and press Enter.                        
+  Type 'quit' or 'exit' to leave.                            
+
 """
 
 
@@ -139,7 +138,7 @@ def main() -> None:
             if not assistant_reply:
                 assistant_reply = "I wasn't able to generate a response. Please try again."
 
-            print(f"\n🤖 Assistant:\n{assistant_reply}")
+            print(f"\n Assistant:\n{assistant_reply}")
 
             # Update messages with the full conversation from the agent
             # so future turns have proper context (including tool interactions)
@@ -160,7 +159,7 @@ def main() -> None:
             ]
 
         except Exception as e:
-            print(f"\n❌ Error: {e}")
+            print(f"\n Error: {e}")
             print("   Please try rephrasing your question.")
 
 

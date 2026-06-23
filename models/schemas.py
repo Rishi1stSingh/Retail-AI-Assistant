@@ -14,9 +14,8 @@ from typing import Optional
 from pydantic import BaseModel, Field
 
 
-# ---------------------------------------------------------------------------
 # Enums
-# ---------------------------------------------------------------------------
+
 
 class OrderStatus(str, Enum):
     """Possible statuses for a customer order."""
@@ -34,9 +33,9 @@ class ReturnDecision(str, Enum):
     EXCEPTION = "exception"
 
 
-# ---------------------------------------------------------------------------
+
 # Product schemas
-# ---------------------------------------------------------------------------
+
 
 class Product(BaseModel):
     """Represents a single product in the catalogue."""
@@ -78,9 +77,9 @@ class ProductSearchResult(BaseModel):
     products: list[Product] = Field(default_factory=list, description="List of matching products")
 
 
-# ---------------------------------------------------------------------------
+#
 # Order schemas
-# ---------------------------------------------------------------------------
+
 
 class OrderItem(BaseModel):
     """A single line item within an order."""
@@ -107,9 +106,9 @@ class Order(BaseModel):
     shipping_address: str = Field("", description="Shipping address")
 
 
-# ---------------------------------------------------------------------------
+
 # Return evaluation schemas
-# ---------------------------------------------------------------------------
+
 
 class ReturnEvaluation(BaseModel):
     """Structured decision returned by the evaluate_return tool."""
@@ -134,9 +133,9 @@ class ReturnEvaluation(BaseModel):
     )
 
 
-# ---------------------------------------------------------------------------
+
 # Generic tool response wrapper
-# ---------------------------------------------------------------------------
+
 
 class ToolResponse(BaseModel):
     """Generic wrapper for tool outputs sent back to the agent."""

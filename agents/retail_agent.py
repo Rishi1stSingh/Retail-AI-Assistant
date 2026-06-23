@@ -15,9 +15,9 @@ from tools.order_tools import get_order
 from tools.return_tools import evaluate_return
 
 
-# ---------------------------------------------------------------------------
+
 # Tool registry
-# ---------------------------------------------------------------------------
+
 
 ALL_TOOLS = [
     search_products,
@@ -27,9 +27,9 @@ ALL_TOOLS = [
 ]
 
 
-# ---------------------------------------------------------------------------
+
 # Agent factory
-# ---------------------------------------------------------------------------
+
 
 def build_agent(llm):
     """Build and return the Retail AI Assistant agent.
